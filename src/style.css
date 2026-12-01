@@ -1,0 +1,109 @@
+@import '@fontsource-variable/inter';
+@import '@fortawesome/fontawesome-free/css/all.min.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, sans-serif;
+
+  --color-cream: #faf7f1;
+  --color-sand: #f0e8db;
+  --color-ink: #352a23;
+  --color-muted: #75685e;
+  --color-brand: #ad4c32;
+  --color-brand-strong: #963f28;
+  --color-brand-soft: #f6e4d9;
+  --color-line: #ddd3c6;
+  --color-footer: #352e28;
+  --color-footer-muted: #e0d5ca;
+  --color-monogram: #e4d3bc;
+  --color-gold: #ebc983;
+  --color-overlay: #251b16;
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    @apply bg-brand/20;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-brand/40 ring-offset-2 ring-offset-cream;
+  }
+}
+
+@layer components {
+  .container-kawan {
+    @apply mx-auto w-full max-w-[1440px] px-5 md:px-8 lg:px-[88px];
+  }
+
+  .eyebrow {
+    @apply text-[11px] font-bold uppercase leading-[15px] tracking-[0.06em] text-brand;
+  }
+
+  .display-hero {
+    @apply text-[43px] font-semibold leading-[46px] tracking-[-0.015em] text-ink md:text-[56px] md:leading-[60px] lg:text-[64px] lg:leading-[69px];
+  }
+
+  .display-page {
+    @apply text-[38px] font-semibold leading-[45px] tracking-[-0.015em] text-ink md:text-[52px] md:leading-[61px];
+  }
+
+  .display-section {
+    @apply text-[31px] font-semibold leading-[37px] tracking-[-0.01em] text-ink md:text-[38px] md:leading-[45px];
+  }
+
+  .display-card {
+    @apply text-[22px] font-semibold leading-[26px] text-ink;
+  }
+
+  .copy-lg {
+    @apply text-[15px] leading-[25px] text-muted md:text-[17px] md:leading-[28px];
+  }
+
+  .copy-md {
+    @apply text-[15px] leading-[25px] text-muted;
+  }
+
+  .copy-sm {
+    @apply text-[14px] leading-[23px] text-muted;
+  }
+
+  .copy-xs {
+    @apply text-[13px] leading-[21px] text-muted;
+  }
+
+  .caption {
+    @apply text-[12px] leading-[20px] text-muted;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-3 rounded-lg px-5 py-[15px] text-[14px] font-semibold leading-[17px] transition-colors;
+  }
+
+  .btn-primary {
+    @apply bg-brand text-white hover:bg-brand-strong;
+  }
+
+  .btn-outline {
+    @apply border border-line text-ink hover:bg-white/60;
+  }
+
+  .card-surface {
+    @apply rounded-2xl border border-line bg-white;
+  }
+
+  .field {
+    @apply w-full rounded-lg border border-line bg-cream px-[14px] py-[14px] text-[13px] leading-[16px] text-ink placeholder:text-muted focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
