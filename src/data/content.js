@@ -22,10 +22,10 @@ export const store = {
   descriptor: 'Toko Bangunan',
   tagline:
     'Kawan belanja material, teman cari solusi. Dari perbaikan kecil sampai rencana rumah impian.',
-  whatsapp: '08xx-xxxx-xxxx',
+  whatsapp: '0878-4896-8733',
   whatsappHref:
-    'https://wa.me/?text=Halo%20Semua%20Kawan%2C%20saya%20mau%20tanya%20kebutuhan%20bahan.',
-  email: 'halo@semuakawan.example',
+    'https://wa.me/6287848968733?text=Halo%20Semua%20Kawan%2C%20saya%20mau%20tanya%20kebutuhan%20bahan.',
+  email: 'fauzand7@gmail.com',
 }
 
 export const materialCategories = [
@@ -130,21 +130,21 @@ export const testimonials = [
 export const team = [
   {
     role: 'Kawan pilih material',
-    name: 'Mbak Rani',
+    name: 'Bu Ida',
     description: 'Siap bantu cocokkan kebutuhan dan pilihan bahan.',
     note: 'Profil tim ilustratif',
     photo: teamPhoto1,
   },
   {
     role: 'Kawan konsultasi',
-    name: 'Mas Bima',
+    name: 'Pak Nok',
     description: 'Teman diskusi untuk rencana perbaikan di rumah.',
     note: 'Profil tim ilustratif',
     photo: teamPhoto2,
   },
   {
     role: 'Kawan pengiriman',
-    name: 'Pak Dedi',
+    name: 'Mas Lutfi',
     description: 'Bantu rapikan pesanan sebelum berangkat.',
     note: 'Profil tim ilustratif',
     photo: teamPhoto3,
@@ -179,6 +179,7 @@ export const articles = [
     excerpt: 'Cat interior dan eksterior punya tugas berbeda. Ini panduan singkat sebelum belanja.',
     readingTime: '4 menit baca · Artikel contoh',
     image: articlePhoto1,
+    url: 'https://www.dulux.co.id/id/inspirasi-warna/pilih-warna-cat-ruangan',
   },
   {
     category: 'Kenali material',
@@ -187,6 +188,7 @@ export const articles = [
     excerpt: 'Kenali karakter bahan sebelum memilih papan untuk rak, meja, atau partisi.',
     readingTime: '5 menit baca · Artikel contoh',
     image: articlePhoto2,
+    url: 'https://rumahmebel.id/perbandingan-furniture-kayu-solid-vs-plywood/',
   },
   {
     category: 'Renovasi rumah',
@@ -195,6 +197,7 @@ export const articles = [
     excerpt: 'Dari kondisi pipa sampai lapisan kedap air, jangan terburu-buru memilih keramik.',
     readingTime: '6 menit baca · Artikel contoh',
     image: articlePhoto3,
+    url: 'https://www.kompas.com/homey/read/2021/07/29/084500976/mau-renovasi-kamar-mandi-perhatikan-5-hal-ini-dulu',
   },
   {
     category: 'Rencana & biaya',
@@ -203,6 +206,7 @@ export const articles = [
     excerpt: 'Mulai dari prioritas, daftar material, hingga ruang untuk kebutuhan tak terduga.',
     readingTime: '4 menit baca · Artikel contoh',
     image: articlePhoto4,
+    url: 'https://auragroup.id/tips-menyusun-anggaran-renovasi-rumah-pertama/',
   },
 ]
 
@@ -230,18 +234,18 @@ export const contactChannels = [
     label: 'Email',
     value: store.email,
     href: `mailto:${store.email}`,
-    note: 'Alamat email contoh',
+    note: 'Kirim pertanyaan kapan saja',
   },
   {
     icon: 'fa-solid fa-location-dot',
     label: 'Lokasi toko',
-    value: 'Alamat toko akan ditambahkan',
-    note: 'Belum ada alamat operasional pada konsep ini',
+    value: 'Semua Kawan. UD',
+    note: 'Lihat peta lokasi di bawah',
   },
   {
     icon: 'fa-solid fa-clock',
     label: 'Jam kunjungan',
-    value: 'Konfirmasi sebelum mampir',
-    note: 'Jadwal operasional belum ditetapkan',
+    value: 'Senin – Sabtu, 08.00 – 16.30',
+    note: 'Minggu tutup',
   },
 ]

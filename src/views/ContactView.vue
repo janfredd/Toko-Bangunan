@@ -36,7 +36,7 @@ import { contactChannels, store } from '../data/content'
               Chat WhatsApp <i class="fa-solid fa-arrow-right text-[13px]"></i>
             </a>
             <p class="text-[12px] leading-5 text-muted">
-              {{ store.whatsapp }} · Nomor dummy, belum aktif.
+              {{ store.whatsapp }} · Senin – Sabtu, 08.00 – 16.30.
             </p>
           </div>
 
@@ -84,7 +84,7 @@ import { contactChannels, store } from '../data/content'
         <h2 class="text-[28px] font-semibold leading-[34px] text-ink md:text-[36px] md:leading-[42px]">
           Nanti, mampir ke toko, ya.
         </h2>
-        <p class="copy-sm">Peta akan tersedia setelah alamat toko dikonfirmasi.</p>
+        <p class="copy-sm">Senin sampai Sabtu, pukul 08.00 – 16.30. Minggu tutup.</p>
       </div>
 
       <div class="mt-6">

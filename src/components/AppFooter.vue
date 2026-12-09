@@ -45,7 +45,7 @@ import BrandLogo from './BrandLogo.vue'
               {{ store.email }}
             </a>
             <p class="text-[11px] leading-[18px] text-footer-muted">
-              Kontak &amp; lokasi contoh, belum aktif.
+              Senin – Sabtu, 08.00 – 16.30.
             </p>
           </div>
         </div>

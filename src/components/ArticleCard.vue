@@ -5,7 +5,10 @@ defineProps({
 </script>
 
 <template>
-  <article
+  <a
+    :href="article.url"
+    target="_blank"
+    rel="noopener"
     class="flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white transition duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_28px_rgba(53,42,35,0.08)]"
   >
     <img
@@ -25,5 +28,5 @@ defineProps({
         <i class="fa-solid fa-arrow-right text-[16px] text-brand" aria-hidden="true"></i>
       </div>
     </div>
-  </article>
+  </a>
 </template>
